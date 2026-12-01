@@ -1,0 +1,27 @@
+SITIO TURÍSTICO APATZINGÁN
+
+Archivos:
+- index.html: Inicio
+- atractivos.html: Actividades y atractivos
+- visita.html: Página adicional para planear la visita
+- publicacion-redes.html: Propuesta de publicación social
+- styles.css y script.js: estilos e interacción móvil
+
+PARA VERLO:
+1. Descomprime el ZIP.
+2. Abre index.html en tu navegador.
+
+PARA PUBLICARLO GRATIS EN VERCEL:
+1. Sube todos estos archivos a un repositorio de GitHub.
+2. En Vercel selecciona Add New > Project e importa el repositorio.
+3. Framework Preset: Other. Build Command y Output Directory pueden quedar vacíos (o Output Directory en ./).
+4. Pulsa Deploy. Comparte el dominio .vercel.app que se genere.
+
+NOTAS:
+- El sitio usa fotografías remotas de Unsplash y Google Fonts, por lo que requiere internet para mostrarlas.
+- Las fotografías son ilustrativas y deben sustituirse por imágenes propias o verificadas del destino antes de una entrega formal.
+- El contenido evita afirmar horarios, precios o servicios no confirmados. Verifica seguridad, accesos y operación de los atractivos antes de publicar.
+- La página publicacion-redes.html es un prototipo visual del arte y copy; puedes capturarla o adaptar el diseño en Canva.
+
+
+VERSIÓN ACTUALIZADA: se reemplazaron fotografías genéricas por imágenes relacionadas con Apatzingán, la Casa de la Constitución, Acahuato y gastronomía local. Las imágenes se cargan desde sus sitios de origen y requieren internet. Referencias: Sistema de Información Cultural de la Secretaría de Cultura (Casa de la Constitución); Noventa Grados (Acahuato); Visit Michoacán (cocinera tradicional de Apatzingán); CB Televisión (festival gastronómico local); fotografía panorámica de Apatzingán. Verifica derechos y atribuciones antes de usos comerciales.
